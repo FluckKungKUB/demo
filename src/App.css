@@ -141,7 +141,7 @@
 }
 
 .filter-btn.active {
-  background: white;
+  background: rgb(221, 220, 220);
   color: var(--primary);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
